@@ -56,9 +56,12 @@ let playerList = [
 console.log(playerList[1].favorites[1]);
 
 //Q5　四則演算(Q4で定義した変数playerList使用)
-let totalAge = playerList[0].age + playerList[1].age + playerList[2].age;
-let averageAge = totalAge/3;
+let totalAge = 0;
 
+for(let i =0; i < playerList.length; i++) {
+    totalAge += playerList[i].age; //各プレイヤーの年齢を足していく
+}
+let averageAge = totalAge / playerList.length; //要素数で割る
 console.log(averageAge);
 
 
